@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnova AI</title>
+    <link rel="stylesheet" href="{% static 'main/styles.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Learnova AI</h1>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <img src="{% static 'main/images/robot.png' %}" alt="AI Robot">
+            <h2>AI Robot</h2>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'main/images/attendance.png' %}" alt="Attendance">
+            <h2>Attendance</h2>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'main/images/notes.png' %}" alt="Notes">
+            <h2>Notes</h2>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'main/images/analyzer.png' %}" alt="Analyzer">
+            <h2>Analyzer</h2>
+        </div>
+    </section>
+</body>
+</html>
